@@ -28,7 +28,12 @@ void getCommand(string line)
 
 void findOperation(string command)
 {
-    if ()
+    if (command == CREATE_BIN){
+        string binId, binType;
+        int capacity;
+        iss >> binId >> capacity >> binType;
+
+    }
 };
 void createBin()
 {
