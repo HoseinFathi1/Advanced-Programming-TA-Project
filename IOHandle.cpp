@@ -1,28 +1,35 @@
 #include "IOHandle.hpp"
 #include <iostream>
 #include "consts.hpp"
+#include <sstream>
 
 using namespace std;
 
 void IOHandle::run()
 {
-    string command;
+    string line;
+    getCommand(line);
 
 };
-void findOperation(string command){
-switch (command) {
-    case CREATE_BIN:
 
-        break;
-    case value2:
-        break;
-    default:
-        break;
-}
+void getCommand(string line)
+{
+    while (getline(cin, line))
+    {
+        if (line.empty())
+            continue;
 
+        istringstream iss(line);
+        string command;
+        iss >> command;
+        findOperation(command);
+    }
+};
+
+void findOperation(string command)
+{
+    if ()
 };
 void createBin()
 {
-
-
 }
